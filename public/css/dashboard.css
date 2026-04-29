@@ -1,0 +1,38 @@
+:root {
+  --transition-speed: 0.2s;
+}
+body {
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+  font-family: 'Segoe UI', system-ui, 'Roboto', sans-serif;
+}
+.card, .list-group-item, .navbar, .offcanvas, .modal-content {
+  transition: background-color var(--transition-speed), border-color var(--transition-speed);
+}
+/* Dark mode custom improvements */
+[data-bs-theme="dark"] .card, 
+[data-bs-theme="dark"] .list-group-item {
+  background-color: #1e1e2f;
+  border-color: #2c2c3a;
+}
+[data-bs-theme="dark"] .table {
+  --bs-table-bg: #1a1a24;
+  color: #e0e0e0;
+}
+[data-bs-theme="dark"] .table-hover tbody tr:hover {
+  background-color: #2a2a38;
+}
+[data-bs-theme="dark"] .progress-bar {
+  background-color: #4ade80;
+}
+/* KPI card icon hover effect */
+.card i {
+  transition: transform 0.2s ease;
+}
+.card:hover i {
+  transform: scale(1.05);
+}
+/* Responsive fine-tuning */
+@media (max-width: 768px) {
+  .display-6 { font-size: 1.8rem; }
+  .navbar-brand { font-size: 1.2rem; }
+}
